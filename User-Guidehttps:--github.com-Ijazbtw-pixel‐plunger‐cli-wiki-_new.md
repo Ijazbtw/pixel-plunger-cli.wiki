@@ -3,7 +3,14 @@
 ## 📌 Introduction
 
 Welcome to the **Pixel Plunger Wiki**! 🎉  
-Pixel Plunger is a **rendering automation tool** designed to simplify and optimize your Blender workflow, especially for long-duration animations. This guide will help you install, set up, and use the application efficiently.
+Pixel Plunger is a **rendering automation tool** designed to simplify and optimize your Blender workflow, especially for long-duration animations.
+
+* ⏰It allows you to schedule render start and stop times
+* 🔁Runs the render repeatedly every day until it’s complete
+* 🚀The entire process runs in the background without the need to open Blender manually.
+* 🛑Stops the app and cleans up schedules after rendering.
+
+ This guide will help you install, set up, and use the application efficiently.
 
 ---
 
